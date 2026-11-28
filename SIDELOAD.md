@@ -10,12 +10,12 @@ This document is not an exact step-by-step of how to sideload. It briefly shows 
 
 ## Typical Sideloading process
 
-For any option, the first step is to download and setup a Sideloading tool ([AltStore](https://altstore.io/), [Sideloadly](https://sideloadly.io/), [SideStore](https://sidestore.io/), or similar) on your PC and on your iPhone / iPad.
+For any option, the first step is to download and setup a **Sideloading tool** ([AltStore](https://altstore.io/), [Sideloadly](https://sideloadly.io/), [SideStore](https://sidestore.io/), or similar) on your PC and on your iPhone / iPad.
 
 ### Option 1: Install .ipa directly
 
 1. Download the `.ipa` from [Releases](https://github.com/LeoManrique/sm64coopdx-ios/releases/latest).
-2. Use your sideloading tool to install it on your device, signed with your Apple ID.
+2. Use your **Sideloading tool** to install it on your device, signed with your Apple ID.
 3. Trust the certificate on the device, re-sign when needed.
 
 ### Option 2: add the source in AltStore / SideStore
